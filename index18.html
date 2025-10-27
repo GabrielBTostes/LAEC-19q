@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+
+        let produto = parseFloat(prompt("Digite o valor do produto:"));
+        let venda = 0;
+
+        if (produto < 20) {
+            venda = produto * 1.45;
+            alert("Valor do produto: " + produto + ", valor da venda: " + venda + ", lucro de 45%");
+        }
+        if (produto >= 20) {
+            venda = produto * 1.30;
+            alert("Valor do produto: " + produto + ", valor da venda: " + venda + ", lucro de 30%");
+        }
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jokenpo Simples</title>
+</head>
+
+<body>
+    <script>
+        let arma = parseInt(prompt("Bem vindo ao Jonkempo // 1 - Pedra  2 - Papel  3 - Tesoura"))
+        let bot = Math.floor(Math.random() * 3) + 1
+
+        if (arma == bot) {
+            alert("Empate")
+        } else if (arma == 1 && bot == 3) {
+            alert("Voce: Pedra  Bot: Tesoura  Voce venceu")
+        } else if (arma == 2 && bot == 1) {
+            alert("Voce: Papel  Bot: Pedra  Voce venceu")
+        } else if (arma == 3 && bot == 2) {
+            alert("Voce: Tesoura  Bot: Papel  Voce venceu")
+        } else if (arma == 1 && bot == 2) {
+            alert("Voce: Pedra  Bot: Papel  Bot venceu")
+        } else if (arma == 2 && bot == 3) {
+            alert("Voce: Papel  Bot: Tesoura  Bot venceu")
+        } else if (arma == 3 && bot == 1) {
+            alert("Voce: Tesoura  Bot: Pedra  Bot venceu")
+        } else {
+            alert("Opcao invalida")
+        }
+    </script>
+</body>
+
+</html>
